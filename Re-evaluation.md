@@ -1,4 +1,6 @@
-In this evaluation run we change the ranking by making the query terms mandatory, but changing the boolean operator to "OR". We also filter out advertisements as they contain no information.
+# Re-evaluation
+
+In this re-evaluation run we change the ranking by making the query terms mandatory, but changing the boolean operator to "OR". We also filter out advertisements as they contain no information.
 
     <topic number="1">
       <query>vluchtelingen vietnam</query>
