@@ -7,6 +7,6 @@ Welcome to the TelegraafES wiki!
 4. [Timeline](https://github.com/JulianThijssen/TelegraafES/wiki/Timeline)
 5. [Faceted Search](https://github.com/JulianThijssen/TelegraafES/wiki/Faceted-Search)
 6. [Evaluation](https://github.com/JulianThijssen/TelegraafES/wiki/Evaluation)
-7. [Evaluation 2](https://github.com/JulianThijssen/TelegraafES/wiki/Evaluation-2)
+7. [Evaluation 2](https://github.com/JulianThijssen/TelegraafES/wiki/Re-Evaluation)
 
 [Live-demo](http://178.62.218.188/)
