@@ -9,4 +9,6 @@ Welcome to the TelegraafES wiki!
 6. [Evaluation](https://github.com/JulianThijssen/TelegraafES/wiki/Evaluation)
 7. [Re-evaluation](https://github.com/JulianThijssen/TelegraafES/wiki/Re-Evaluation)
 
+[Additional notes](https://github.com/JulianThijssen/TelegraafES/wiki/Additional-Notes)
+
 [Live-demo](http://178.62.218.188/)
