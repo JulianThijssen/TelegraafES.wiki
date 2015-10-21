@@ -1,3 +1,5 @@
+# Advanced Search
+
 To allow for advanced search we change the query from the relatively simple:
 
     {
