@@ -5,6 +5,7 @@
 
     Judge 1: N R N R R N N N N N
     Judge 2: N R N N R N N N N R
+    Kappa: 0.52
 
     <topic number="2">
       <query>tweede wereld oorlog</query>
@@ -13,6 +14,7 @@
 
     Judge 1: R R R R R N N N N N
     Judge 2: N N N R R N N N N N
+    Kappa: 0.4
 
     <topic number="3">
       <query>vogeltrek</query>
@@ -21,6 +23,7 @@
 
     Judge 1: N R R R R R R N R R
     Judge 2: N N R R N N R N R R
+    Kappa: 0.4
 
     <topic number="4">
       <query>griep</query>
@@ -29,6 +32,7 @@
 
     Judge 1: N N N N N N N N N N
     Judge 2: N N N N N N N N N N
+    Kappa: NaN
 
     <topic number="5">
       <query>terrorisme bestrijding</query>
@@ -37,3 +41,4 @@
 
     Judge 1: R R N R N R R R R R
     Judge 2: N R N R N R N R R R
+    Kappa: 0.55
