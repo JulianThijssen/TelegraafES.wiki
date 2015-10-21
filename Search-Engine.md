@@ -1,1 +1,9 @@
-Stub
+# The Search Engine
+
+The search engine is built on Elastic Search and works on the Telegraaf collection. It allows full text search through the documents and will return a number of results on the front page.
+
+### Indexing
+The indexing of the collection is fueled by a Java program that takes a list of XML documents, splits them up in bulk Json requests and then individually feeds them into the Elastic Search. This makes the process of indexing fully-automatic except for the user having to supply a list of document he/she wants to index. This could have been programmed in any programming language, but I am most comfortable in Java.
+
+### Querying
+The querying of the collection is enabled by **elasticsearch-php** which makes it very easy to post requests through to ElasticSearch. It also minimizes any abstraction between the site back-end where requests from the user come in, and immediately passes it through.
