@@ -1,6 +1,6 @@
 # Telegraaf Search Engine
-Julian Thijssen  
-Bas Verhaar  
+Julian Thijssen (10461329)  
+Bas Verhaar (10177914)  
 
 ##Table of Contents:
 1. [The Search Engine](https://github.com/JulianThijssen/TelegraafES/wiki/Search-Engine)
