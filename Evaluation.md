@@ -1,7 +1,7 @@
-<topic number="1">
-  <query>vluchtelingen vietnam</query>
-  <description>Informatie over vietnamese vluchtelingen in Thailand</description>
-</topic>
+    <topic number="1">
+      <query>vluchtelingen vietnam</query>
+      <description>Informatie over vietnamese vluchtelingen in Thailand</description>
+    </topic>
 
 N  N
 R  R
@@ -14,10 +14,10 @@ N  N
 N  N
 N  R
 
-<topic number="2">
-  <query>tweede wereld oorlog</query>
-  <description>Informatie over Tweede Wereld Oorlog</description>
-</topic>
+    <topic number="2">
+      <query>tweede wereld oorlog</query>
+      <description>Informatie over Tweede Wereld Oorlog</description>
+    </topic>
 R  N
 R  N
 R  N
@@ -29,10 +29,10 @@ N  N
 N  N
 N  N
 
-<topic number="3">
-  <query>vogeltrek</query>
-  <description>Informatie over de vogeltrek in Nederland</description>
-</topic>
+    <topic number="3">
+      <query>vogeltrek</query>
+      <description>Informatie over de vogeltrek in Nederland</description>
+    </topic>
 N  N
 R  N
 R  R
@@ -44,10 +44,10 @@ N  N
 R  R
 R  R
 
-<topic number="4">
-  <query>griep</query>
-  <description>Informatie over griep in Nederland</description>
-</topic>
+    <topic number="4">
+      <query>griep</query>
+      <description>Informatie over griep in Nederland</description>
+    </topic>
 N  N
 N  N
 N  N
@@ -59,10 +59,10 @@ N  N
 N  N
 N  N
 
-<topic number="5">
-  <query>terrorisme bestrijding</query>
-  <description>Informatie over terrorisme bestrijding in Nederland</description>
-</topic>
+    <topic number="5">
+      <query>terrorisme bestrijding</query>
+      <description>Informatie over terrorisme bestrijding in Nederland</description>
+    </topic>
 R  N
 R  R
 N  N
