@@ -7,9 +7,9 @@
     Judge 2: N R N N R N N N N R
     Kappa: 0.52
     Pave(J1): 0.53
-    Pave(J2): 0.4
-    P@10(J1): 3/10
-    P@10(J2): 3/10
+    Pave(J2): 0.40
+    P@10(J1): 0.30
+    P@10(J2): 0.30
 
     <topic number="2">
       <query>tweede wereld oorlog</query>
@@ -21,8 +21,8 @@
     Kappa: 0.4
     Pave(J1): 1.0
     Pave(J2): 0.325
-    P@10(J1): 5/10
-    P@10(J2): 2/10
+    P@10(J1): 0.50
+    P@10(J2): 0.20
 
     <topic number="3">
       <query>vogeltrek</query>
@@ -34,8 +34,8 @@
     Kappa: 0.4
     Pave(J1): 0.75
     Pave(J2): 0.44
-    P@10(J1): 8/10
-    P@10(J2): 5/10
+    P@10(J1): 0.80
+    P@10(J2): 0.50
 
     <topic number="4">
       <query>griep</query>
@@ -47,8 +47,8 @@
     Kappa: NaN
     Pave(J1): 0
     Pave(J2): 0
-    P@10(J1): 0/10
-    P@10(J2): 0/10
+    P@10(J1): 0
+    P@10(J2): 0
 
     <topic number="5">
       <query>terrorisme bestrijding</query>
@@ -60,5 +60,5 @@
     Kappa: 0.55
     Pave(J1): 0.81
     Pave(J2): 0.53
-    P@10(J1): 8/10
-    P@10(J2): 6/10
+    P@10(J1): 0.80
+    P@10(J2): 0.60
