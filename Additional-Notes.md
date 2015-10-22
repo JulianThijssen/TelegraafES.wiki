@@ -3,6 +3,14 @@
 ### Optimised indexing
 Since the whole Telegraaf collection is over 12GB, the indexing is quite slow when one has to put in the documents 1-by-1. To speed this process up, we developed a program which will take a list of XML files to index. Since each files contains a massive amount of documents, our program splits this file up into bulks of 10000 documents. It consequently goes through each documents and extracts the necessary information from them. Then it saves this collection of bulk files as a .es file, where the documents are now formatted in Json and information on how to insert the document is prepended. These bulk files are about ~15MB each and are therefore perfect for bulk insertion into Elastic Search.
 
+    { "index" : { "_index" : "test", "_type" : "type1", "_id" : "1" } }
+    { "field1" : "value1" }
+    { "delete" : { "_index" : "test", "_type" : "type1", "_id" : "2" } }
+    { "create" : { "_index" : "test", "_type" : "type1", "_id" : "3" } }
+    { "field1" : "value3" }
+    { "update" : {"_id" : "1", "_type" : "type1", "_index" : "index1"} }
+    { "doc" : {"field2" : "value2"} }
+
 After generating these bulk files from the original file, the program uses Curl to bulk insert the documents inside into the database. Should the user have multiple servers running that are connected to the same cluster this bulk indexing operation can even be done in parallel. When a bulk file is completely indexed, the file is removed to avoid cluttering the file system.
 
 This bulk insertion speeds up the indexing operation quite a bit, in fact we can index 2.2GB in about 25 minutes (On a 2-cpu, 40GB SSD, 1GB memory computer).
