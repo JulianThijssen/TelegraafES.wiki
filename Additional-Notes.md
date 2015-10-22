@@ -5,11 +5,10 @@ Since the whole Telegraaf collection is over 12GB, the indexing is quite slow wh
 
     { "index" : { "_index" : "test", "_type" : "type1", "_id" : "1" } }
     { "field1" : "value1" }
-    { "delete" : { "_index" : "test", "_type" : "type1", "_id" : "2" } }
-    { "create" : { "_index" : "test", "_type" : "type1", "_id" : "3" } }
-    { "field1" : "value3" }
-    { "update" : {"_id" : "1", "_type" : "type1", "_index" : "index1"} }
-    { "doc" : {"field2" : "value2"} }
+    { "index" : { "_index" : "test", "_type" : "type1", "_id" : "1" } }
+    { "field1" : "value1" }
+    { "index" : { "_index" : "test", "_type" : "type1", "_id" : "1" } }
+    { "field1" : "value1" }
 
 After generating these bulk files from the original file, the program uses Curl to bulk insert the documents inside into the database. Should the user have multiple servers running that are connected to the same cluster this bulk indexing operation can even be done in parallel. When a bulk file is completely indexed, the file is removed to avoid cluttering the file system.
 
