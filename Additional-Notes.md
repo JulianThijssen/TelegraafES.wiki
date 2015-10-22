@@ -12,6 +12,22 @@ Since the whole Telegraaf collection is over 12GB, the indexing is quite slow wh
 
 After generating these bulk files from the original file, the program uses Curl to bulk insert the documents inside into the database. Should the user have multiple servers running that are connected to the same cluster this bulk indexing operation can even be done in parallel. When a bulk file is completely indexed, the file is removed to avoid cluttering the file system.
 
+
+    if (fileName.endsWith(".es")) {
+        if (PARALLEL) {
+            while (coresUsed == NUM_CORES) {
+                try {Thread.sleep(100);} catch (InterruptedException e) {}
+            }
+            IndexUnit unit = new IndexUnit(files[i]);
+            unit.start();
+        } else {
+            System.out.println("Indexing: " + fileName);
+            Curl.post(fileName);
+            files[i].delete();
+            System.out.println("Indexed: " + fileName);
+        }
+    }
+
 This bulk insertion speeds up the indexing operation quite a bit, in fact we can index 2.2GB in about 25 minutes (On a 2-cpu, 40GB SSD, 1GB memory computer).
 
 In addition the program runs several Curl commands before the indexing starts. These commands serve to take away performance from the search function of Elastic Search and temporarily increase the speed of indexing. Firstly, we create the index and set the standard mapping for our documents, so that ES doesn't have to figure it out. Secondly, we turn off merging by setting the store throttling to "none". This prevents merge operations from taking I/O resources away from our indexing operation. Thirdly, we set the refresh interval of the shards belonging to our cluster to 30 seconds (from 1 second), this prevents the inverted index from constantly trying to update with the new data flowing in and again gives us more resources to perform our indexing. Turning the refresh off during the indexing would increase performance more, but overflows memory quickly (we found 30s to be a good compromise on our 1GB mem computer). Lastly, we set the number of replicas of our index to 0, to prevent our indexed files from having to be replicated across other shards for reliability, since this is essentially copying our whole index.
