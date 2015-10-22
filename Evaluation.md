@@ -56,4 +56,4 @@ In order to evaluate the success of our search engine we have made five informat
     Pave(J1): 0.81
     Pave(J2): 0.53
 
-![Precision@10](imgur.com/7ApbQbc.png)
+![Precision@10](i.imgur.com/7ApbQbc.png)
